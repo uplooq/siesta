@@ -63,6 +63,11 @@
     "An introduction to the basics of sailing",
     "Fuel"
   ],
+  "extras": [
+    "Flights",
+    "Transfer to the marina — we can help you book it",
+    "Meals on the boat and in restaurants"
+  ],
   "reviewIds": [],
   "harbor": {
     "port": "Koh Chang, Thailand",

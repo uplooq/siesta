@@ -89,6 +89,11 @@
     "An introduction to the basics of sailing",
     "Fuel"
   ],
+  "extras": [
+    "Flights to Marmaris and back",
+    "Transfer to the marina — we can help you book it",
+    "Meals and personal expenses"
+  ],
   "reviewIds": ["olga", "artem"],
   "harbor": {
     "port": "Marmaris, Turkey",

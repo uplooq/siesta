@@ -7,6 +7,7 @@
   "year": "2027",
   "price": "1 950 €",
   "priceUnit": "per guest",
+  "priceNote": "plus ~300 € for food and restaurants",
   "tagline": "A week under sail on the Andaman Sea: the limestone cliffs of Phang Nga Bay, hidden lagoons, the tropical islands of Krabi and the turquoise bays of Phi Phi. We swim in clear water, explore caves by kayak, discover island villages and watch the sunsets from the deck. Sea, freedom and life at your own pace.",
   "cover": "/photos/phuket/cover.webp",
   "coverAlt": "View from above of Maya Bay: a white beach and turquoise water ringed by green cliffs",
@@ -65,8 +66,17 @@
   "included": [
     "Accommodation on the yacht in a double cabin",
     "A professional skipper",
-    "An introduction to the basics of sailing",
+    "Sailing instruction",
+    "Entrance tickets to national parks",
+    "Mooring and anchorage fees along the route",
+    "Snorkelling gear",
+    "SUP board",
     "Fuel"
+  ],
+  "extras": [
+    "Flights",
+    "Transfer to the marina — we can help you book it",
+    "Meals on the boat and in restaurants — about 300 €"
   ],
   "conditions": [
     {

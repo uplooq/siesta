@@ -7,6 +7,7 @@
   "year": "2027",
   "price": "1 800 €",
   "priceUnit": "per guest",
+  "priceNote": "plus ~300 € for food, fuel and marinas",
   "tagline": "A week in the open Atlantic around the central group of the Azores: Faial, São Jorge, Terceira and Pico. Volcanic shores, lava terraces above the ocean and Horta marina, its walls painted by crews who have crossed the ocean.",
   "cover": "/photos/azores/under-sail.webp",
   "coverAlt": "A yacht heeling under sail off a green Azorean shore, white foam along the hull",
@@ -94,9 +95,13 @@
   ],
   "included": [
     "Accommodation on the yacht in a double cabin",
-    "A professional skipper",
-    "An introduction to the basics of sailing",
-    "Fuel"
+    "A professional skipper and an introduction to the basics of sailing",
+    "Bed linen and a towel"
+  ],
+  "extras": [
+    "Flights",
+    "Transfer to the marina — we can help you arrange it",
+    "Meals on the boat and in restaurants, fuel and marina fees — about 300 €"
   ],
   "reviewIds": [],
   "harbor": {
