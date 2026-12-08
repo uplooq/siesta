@@ -20,17 +20,27 @@ export const Trips = () => {
   const sectionRef = useRef<HTMLElement>(null)
   const tabRefs = useRef(new Map<TripGroup, HTMLButtonElement>())
   const pushedRef = useRef(false)
+  const scrollYRef = useRef<number | null>(null)
+  const leavingRef = useRef(false)
 
   useEffect(() => {
     const sync = () => {
       const match = location.hash.match(tripHash)
       if (match && trips.some((trip) => trip.id === match[1])) {
+        scrollYRef.current ??= window.scrollY
         setOpenId(match[1])
         selectTrip(match[1])
         return
       }
       pushedRef.current = false
+      leavingRef.current = false
       setOpenId(null)
+      if (scrollYRef.current !== null) {
+        window.scrollTo({ top: scrollYRef.current, behavior: 'instant' })
+        scrollYRef.current = null
+        history.scrollRestoration = 'auto'
+        return
+      }
       if (location.hash === '#travel' || location.hash === '#race') {
         setGroup(location.hash.slice(1) as TripGroup)
         sectionRef.current?.scrollIntoView({
@@ -47,17 +57,24 @@ export const Trips = () => {
   const openTrip = (id: string) => {
     setOpenId(id)
     selectTrip(id)
+    scrollYRef.current = window.scrollY
+    history.scrollRestoration = 'manual'
     history.pushState(null, '', `#trip-${id}`)
     pushedRef.current = true
   }
 
   const closeTrip = () => {
     setOpenId(null)
+    if (leavingRef.current) return
     if (pushedRef.current) {
       pushedRef.current = false
+      leavingRef.current = true
       history.back()
-    } else if (tripHash.test(location.hash)) {
-      history.replaceState(null, '', location.pathname + location.search)
+    } else {
+      scrollYRef.current = null
+      if (tripHash.test(location.hash)) {
+        history.replaceState(null, '', location.pathname + location.search)
+      }
     }
   }
 
